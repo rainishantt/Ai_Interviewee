@@ -1,0 +1,91 @@
+
+/* Error Container */
+.error-container {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+
+  width: 100%;
+  max-width: 650px;
+  margin: 25px auto;
+  padding: 22px;
+
+  background: #fff1f2;
+  border: 1px solid #fecdd3;
+  border-radius: 12px;
+}
+
+/* Error Icon */
+.error-icon {
+  width: 35px;
+  height: 35px;
+  min-width: 35px;
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  background: #e11d48;
+  color: #ffffff;
+  border-radius: 50%;
+
+  font-size: 22px;
+  font-weight: 800;
+}
+
+/* Error Content */
+.error-content {
+  flex: 1;
+}
+
+.error-content h3 {
+  margin: 0 0 8px;
+  color: #9f1239;
+  font-size: 17px;
+  font-weight: 700;
+}
+
+.error-content p {
+  margin: 0;
+  color: #881337;
+  font-size: 14px;
+  line-height: 1.6;
+}
+
+/* Retry Button */
+.error-retry-button {
+  margin-top: 15px;
+  padding: 10px 20px;
+
+  background: #e11d48;
+  color: #ffffff;
+  border: none;
+  border-radius: 7px;
+
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+
+  transition: all 0.3s ease;
+}
+
+.error-retry-button:hover {
+  background: #be123c;
+  transform: translateY(-2px);
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .error-container {
+    padding: 16px;
+    gap: 12px;
+  }
+
+  .error-content h3 {
+    font-size: 15px;
+  }
+
+  .error-content p {
+    font-size: 13px;
+  }
+}

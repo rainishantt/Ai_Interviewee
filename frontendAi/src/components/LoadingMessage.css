@@ -1,0 +1,76 @@
+
+/* Loading Container */
+.loading-container {
+  min-height: 250px;
+  width: 100%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+
+  padding: 40px 20px;
+  text-align: center;
+  background: #ffffff;
+  border-radius: 16px;
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  width: 55px;
+  height: 55px;
+
+  border: 5px solid #e0e7ff;
+  border-top: 5px solid #6366f1;
+  border-radius: 50%;
+
+  animation: spin 0.8s linear infinite;
+  margin-bottom: 25px;
+}
+
+/* Spinner Animation */
+@keyframes spin {
+  from {
+    transform: rotate(0deg);
+  }
+
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+/* Loading Title */
+.loading-title {
+  font-size: 21px;
+  font-weight: 700;
+  color: #172554;
+  margin-bottom: 10px;
+}
+
+/* Loading Description */
+.loading-description {
+  font-size: 14px;
+  color: #64748b;
+  line-height: 1.6;
+  max-width: 400px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+  .loading-container {
+    padding: 30px 15px;
+  }
+
+  .loading-spinner {
+    width: 45px;
+    height: 45px;
+  }
+
+  .loading-title {
+    font-size: 18px;
+  }
+
+  .loading-description {
+    font-size: 13px;
+  }
+}

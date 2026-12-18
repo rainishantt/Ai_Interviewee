@@ -1,0 +1,270 @@
+
+/* ================================
+   NOT FOUND PAGE
+================================ */
+
+.notfound-page {
+  min-height: 100vh;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+  background: #0b1020;
+  color: #f8fafc;
+  font-family: "Inter", sans-serif;
+  padding: 30px 20px 20px;
+}
+
+/* Background Shapes */
+
+.notfound-background-shape {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(100px);
+  pointer-events: none;
+  opacity: 0.15;
+}
+
+.shape-one {
+  width: 350px;
+  height: 350px;
+  background: #8b5cf6;
+  top: -120px;
+  left: -100px;
+}
+
+.shape-two {
+  width: 400px;
+  height: 400px;
+  background: #6366f1;
+  bottom: -150px;
+  right: -100px;
+}
+
+/* Main Content */
+
+.notfound-content {
+  width: 100%;
+  max-width: 650px;
+  position: relative;
+  z-index: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  margin: auto;
+}
+
+/* Brand */
+
+.notfound-brand {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 55px;
+  color: #f8fafc;
+  text-decoration: none;
+  font-size: 23px;
+  font-weight: 800;
+}
+
+.notfound-brand-icon {
+  width: 40px;
+  height: 40px;
+  display: grid;
+  place-items: center;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  color: white;
+  font-size: 22px;
+}
+
+/* 404 Illustration */
+
+.notfound-illustration {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 25px;
+}
+
+.notfound-four {
+  font-size: clamp(100px, 20vw, 165px);
+  font-weight: 900;
+  line-height: 1;
+  color: #a78bfa;
+  text-shadow: 0 10px 40px rgba(139, 92, 246, 0.2);
+}
+
+.notfound-zero {
+  width: clamp(90px, 17vw, 145px);
+  height: clamp(90px, 17vw, 145px);
+  display: grid;
+  place-items: center;
+  border: 13px solid #6366f1;
+  border-radius: 50%;
+  background: rgba(99, 102, 241, 0.08);
+  box-shadow: 0 0 45px rgba(99, 102, 241, 0.2);
+}
+
+.notfound-zero span {
+  font-size: 65px;
+  font-weight: 800;
+  color: #c4b5fd;
+}
+
+/* Text */
+
+.notfound-label {
+  color: #a78bfa;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 3px;
+  margin-bottom: 15px;
+}
+
+.notfound-content h1 {
+  font-size: clamp(28px, 5vw, 42px);
+  font-weight: 800;
+  letter-spacing: -1px;
+  margin-bottom: 15px;
+}
+
+.notfound-description {
+  max-width: 460px;
+  color: #94a3b8;
+  font-size: 15px;
+  line-height: 1.8;
+}
+
+/* Buttons */
+
+.notfound-actions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin-top: 32px;
+}
+
+.notfound-home-btn,
+.notfound-back-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  padding: 14px 23px;
+  border-radius: 10px;
+  font-size: 13px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: all 0.25s ease;
+}
+
+.notfound-home-btn {
+  text-decoration: none;
+  color: white;
+  background: linear-gradient(135deg, #8b5cf6, #6366f1);
+  box-shadow: 0 8px 25px rgba(99, 102, 241, 0.2);
+}
+
+.notfound-home-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.35);
+}
+
+.notfound-home-btn span {
+  font-size: 18px;
+}
+
+.notfound-back-btn {
+  color: #e2e8f0;
+  background: #181f38;
+  border: 1px solid #343d59;
+}
+
+.notfound-back-btn:hover {
+  background: #252e4b;
+  border-color: #8b5cf6;
+}
+
+/* Help Message */
+
+.notfound-help {
+  display: flex;
+  align-items: center;
+  gap: 9px;
+  margin-top: 40px;
+  padding: 13px 18px;
+  border: 1px solid rgba(139, 92, 246, 0.2);
+  border-radius: 10px;
+  background: rgba(139, 92, 246, 0.07);
+  color: #aebbd0;
+  font-size: 12px;
+  line-height: 1.6;
+}
+
+.notfound-help span {
+  color: #a78bfa;
+  font-size: 18px;
+}
+
+/* Footer */
+
+.notfound-footer {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  padding: 20px 10px 5px;
+  border-top: 1px solid rgba(148, 163, 184, 0.1);
+  text-align: center;
+  color: #64748b;
+  font-size: 12px;
+}
+
+/* Responsive */
+
+@media (max-width: 600px) {
+  .notfound-page {
+    padding: 25px 16px 15px;
+  }
+
+  .notfound-brand {
+    margin-bottom: 45px;
+  }
+
+  .notfound-illustration {
+    gap: 8px;
+  }
+
+  .notfound-zero {
+    border-width: 9px;
+  }
+
+  .notfound-zero span {
+    font-size: 45px;
+  }
+
+  .notfound-description {
+    font-size: 13px;
+  }
+
+  .notfound-actions {
+    width: 100%;
+    flex-direction: column;
+  }
+
+  .notfound-home-btn,
+  .notfound-back-btn {
+    width: 100%;
+    max-width: 260px;
+  }
+
+  .notfound-help {
+    max-width: 340px;
+    font-size: 11px;
+  }
+}
